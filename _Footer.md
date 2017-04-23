@@ -1,1 +1,1 @@
-[Installation](https://github.com/EyreFree/EFQRCode/wiki/Install-EFQRCode) - [Cheat Sheet](https://github.com/EyreFree/EFQRCode/wiki/Cheat-Sheet) - [FAQ](https://github.com/EyreFree/EFQRCode/wiki/FAQ) - [API Reference](http://cocoadocs.org/docsets/EFQRCode)
+[Installation](https://github.com/EyreFree/EFQRCode/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/EyreFree/EFQRCode/wiki/Cheat-Sheet) - [FAQ](https://github.com/EyreFree/EFQRCode/wiki/FAQ) - [API Reference](http://cocoadocs.org/docsets/EFQRCode)
