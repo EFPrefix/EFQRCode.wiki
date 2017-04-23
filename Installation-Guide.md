@@ -45,3 +45,15 @@ dependencies: [
     .Package(url: "https://github.com/EyreFree/EFQRCode.git", Version(1, 2, 4))
 ]
 ```
+
+## Next
+
+After installation, you could import EFQRCode to your project by adding this:
+
+```swift
+import EFQRCode
+```
+
+to the files in which you want to use this framework.
+
+Once you prepared, continue to have a look at the [Cheat Sheet](https://github.com/EyreFree/EFQRCode/wiki/Cheat-Sheet) to see how to use EFQRCode.
