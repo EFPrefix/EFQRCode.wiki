@@ -40,6 +40,14 @@ git clone git@github.com:EyreFree/EFQRCode.git; cd EFQRCode/Examples/iOS; open '
 - Swift 3.0+
 - iOS 8.0+ / macOS 10.11+ / tvOS 9.0+
 
+## Next Step
+
+Follow the [Installation Guide](https://github.com/EyreFree/EFQRCode/wiki/Installation-Guide) to integrate EFQRCode to your project.
+
+Curious about what EFQRCode could do and how would it look like when used in your project? See our [Cheat Sheet](https://github.com/EyreFree/EFQRCode/wiki/Cheat-Sheet) page, in which some useful code snippet are listed. There you can learn how to use EFQRCode in your project better.
+
+At last, please also remember to check the full [API Reference](http://cocoadocs.org/docsets/EFQRCode) whenever you need to know more about EFQRCode.
+
 ## Todo
 
 - [ ] Support GIF
