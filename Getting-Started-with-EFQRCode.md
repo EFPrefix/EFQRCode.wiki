@@ -1,0 +1,64 @@
+![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/EFQRCode.jpg)
+
+<p align="center">
+<a href="https://travis-ci.org/EyreFree/EFQRCode"><img src="http://img.shields.io/travis/EyreFree/EFQRCode.svg"></a>
+<a href="https://codecov.io/gh/EyreFree/EFQRCode"><img src="https://codecov.io/gh/EyreFree/EFQRCode/branch/master/graph/badge.svg" alt="Codecov" /></a>
+<a href="https://github.com/Carthage/Carthage/"><img src="https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat"></a>
+<a href="https://swift.org/package-manager/"><img src="https://img.shields.io/badge/SPM-ready-orange.svg"></a>
+<a href="http://cocoapods.org/pods/EFQRCode"><img src="https://img.shields.io/cocoapods/v/EFQRCode.svg?style=flat"></a>
+<a href="http://cocoapods.org/pods/EFQRCode"><img src="https://img.shields.io/cocoapods/p/EFQRCode.svg?style=flat"></a>
+<a href="https://travis-ci.org/EyreFree/EFQRCode"><img src="https://img.shields.io/badge/language-swift-orange.svg"></a>
+<a href="https://codebeat.co/projects/github-com-eyrefree-efqrcode-master"><img alt="codebeat badge" src="https://codebeat.co/badges/01f53e9d-542c-4c22-adc7-d1dbff0d2a6f" /></a>
+</p>
+
+EFQRCode is a tool to generate QRCode image or recognize QRCode from image, in Swift. It is based on `CoreImage`.
+
+- Generation: Create pretty two-dimensional code image with input watermark or icon;
+- Recognition: Recognition rate is higher than simply `CIDetector`.
+
+> [中文介绍](https://github.com/EyreFree/EFQRCode/blob/master/README_CN.md)
+
+## Overview
+
+![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode1.jpg)|![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode2.jpg)|![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode3.jpg)|![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode4.jpg)  
+:---------------------:|:---------------------:|:---------------------:|:---------------------:
+![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode5.jpg)|![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode6.jpg)|![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode7.jpg)|![](https://raw.githubusercontent.com/EyreFree/EFQRCode/assets/QRCode8.jpg)  
+
+## Demo
+
+To run the example project, clone the repo, demos are in the 'Examples' folder.
+
+Or you can run the following command in terminal:
+
+```bash
+git clone git@github.com:EyreFree/EFQRCode.git; cd EFQRCode/Examples/iOS; open 'iOS Example.xcodeproj'
+```
+
+## Requirements
+
+- XCode 8.0+
+- Swift 3.0+
+- iOS 8.0+ / macOS 10.11+ / tvOS 9.0+
+
+## Todo
+
+- [ ] Support GIF
+- [ ] Support more styles
+
+## PS
+
+1. Please select a high contrast foreground and background color combinations;
+2. You should use `magnification` instead of `size` if you want to improve the definition of QRCode image, you can also increase the value of them;
+3. Magnification too high／Size too long／Content too much may cause failure;
+4. It is recommended to test the QRCode image before put it into use;
+5. You can contact me if there is any problem, both `Issue` and `Pull request` are welcome.
+
+PS of PS: I wish you can click the `Star` button if this tool is useful for you, thanks, QAQ...
+
+## Author
+
+EyreFree, eyrefree@eyrefree.org
+
+## License
+
+EFQRCode is available under the MIT license. See the LICENSE file for more info.
