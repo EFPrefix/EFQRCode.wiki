@@ -1,3 +1,5 @@
+## Fast Start
+
 #### 1. Import EFQRCode
 
 Import EFQRCode module where you want to use it:
