@@ -67,10 +67,23 @@ At last, please also remember to check the full [API Reference](http://cocoadocs
 
 PS of PS: I wish you can click the `Star` button if this tool is useful for you, thanks, QAQ...
 
-## Author
+## Other Platforms/Languages
 
-EyreFree, eyrefree@eyrefree.org
+Platforms/Languages|Link
+:-------------------------:|:-------------------------:
+Java|[https://github.com/SumiMakito/AwesomeQRCode](https://github.com/SumiMakito/AwesomeQRCode)
+JavaScript|[https://github.com/SumiMakito/Awesome-qr.js](https://github.com/SumiMakito/Awesome-qr.js)
+Kotlin|[https://github.com/SumiMakito/AwesomeQRCode-Kotlin](https://github.com/SumiMakito/AwesomeQRCode-Kotlin)
+Python|[https://github.com/sylnsfar/qrcode](https://github.com/sylnsfar/qrcode)
+
+## Contact
+
+Email: [eyrefree@eyrefree.org](mailto:eyrefree@eyrefree.org)   
+Weibo: [@EyreFree](http://weibo.com/eyrefree777)   
+Twitter: [@EyreFree777](https://twitter.com/EyreFree777)   
 
 ## License
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/License_icon-mit-88x31-2.svg/128px-License_icon-mit-88x31-2.svg.png)
 
 EFQRCode is available under the MIT license. See the LICENSE file for more info.
