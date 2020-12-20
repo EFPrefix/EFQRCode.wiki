@@ -1,17 +1,17 @@
 ## Getting Started
 
-* [Getting Started with EFQRCode](https://github.com/EyreFree/EFQRCode/wiki/Getting-Started-with-EFQRCode)
-    * [Install EFQRCode](https://github.com/EyreFree/EFQRCode/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/EyreFree/EFQRCode/wiki/Cheat-Sheet)
-* [API Reference](http://cocoadocs.org/docsets/EFQRCode)
+* [Getting Started with EFQRCode](https://github.com/EFPrefix/EFQRCode/wiki/Getting-Started-with-EFQRCode)
+    * [Install EFQRCode](https://github.com/EFPrefix/EFQRCode/wiki/Installation-Guide)
+    * [Cheat Sheet](https://github.com/EFPrefix/EFQRCode/wiki/Cheat-Sheet)
+* [API Reference](https://efprefix.github.io/EFQRCode/)
 
 ## Communication
 
-* [FAQ](https://github.com/EyreFree/EFQRCode/wiki/FAQ)
+* [FAQ](https://github.com/EFPrefix/EFQRCode/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=EFQRCode)
-* [Submit an issue](https://github.com/EyreFree/EFQRCode/issues/new)
-* [Open a pull request](https://github.com/EyreFree/EFQRCode/compare)
+* [Submit an issue](https://github.com/EFPrefix/EFQRCode/issues/new)
+* [Open a pull request](https://github.com/EFPrefix/EFQRCode/compare)
 
 ## Information
 
-* [Change Log](https://github.com/EyreFree/EFQRCode/blob/main/CHANGELOG.md)
+* [Change Log](https://github.com/EFPrefix/EFQRCode/blob/main/CHANGELOG.md)
