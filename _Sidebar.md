@@ -7,8 +7,9 @@
 
 ## Communication
 
-* [FAQ](https://github.com/EFPrefix/EFQRCode/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=EFQRCode)
+* Ask a question ...
+  + in [discussions](https://github.com/EFPrefix/EFQRCode/discussions)
+  + on [stack overflow](http://stackoverflow.com/search?q=EFQRCode)
 * [Submit an issue](https://github.com/EFPrefix/EFQRCode/issues/new)
 * [Open a pull request](https://github.com/EFPrefix/EFQRCode/compare)
 
