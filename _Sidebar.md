@@ -14,4 +14,4 @@
 
 ## Information
 
-* [Change Log](https://github.com/EyreFree/EFQRCode/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/EyreFree/EFQRCode/blob/main/CHANGELOG.md)
