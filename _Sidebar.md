@@ -5,7 +5,7 @@
     * [Cheat Sheet](https://github.com/EFPrefix/EFQRCode/wiki/Cheat-Sheet)
 * [API Reference](https://efprefix.github.io/EFQRCode/)
 
-## Communication
+## Get Involved
 
 * Ask a question ...
   + in [discussions](https://github.com/EFPrefix/EFQRCode/discussions)
