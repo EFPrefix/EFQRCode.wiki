@@ -3,7 +3,7 @@
 * [Getting Started with EFQRCode](https://github.com/EFPrefix/EFQRCode/wiki/Getting-Started-with-EFQRCode)
     * [Install EFQRCode](https://github.com/EFPrefix/EFQRCode/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/EFPrefix/EFQRCode/wiki/Cheat-Sheet)
-* [API Reference](https://efprefix.github.io/EFQRCode/)
+* [API Reference](https://efprefix.github.io/EFQRCode/) | [简体中文版](https://efprefix.github.io/EFQRCode/zh/)
 
 ## Get Involved
 
